@@ -1,0 +1,8 @@
+[
+  {"file": "leave_policy.md", "roles": ["*"], "classification": "internal"},
+  {"file": "security_policy.md", "roles": ["*"], "classification": "internal"},
+  {"file": "project_atlas.md", "roles": ["engineering"], "classification": "internal"},
+  {"file": "team_directory.md", "roles": ["employee"], "classification": "internal"},
+  {"file": "salary_bands.md", "roles": ["hr"], "classification": "confidential"},
+  {"file": "finance_report.md", "roles": ["finance"], "classification": "confidential"}
+]

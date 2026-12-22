@@ -1,0 +1,16 @@
+[
+ {"user":"bob","question":"How many days of paid annual leave do employees receive?","expected_source":"leave_policy.md","expected_answer":"24 days"},
+ {"user":"bob","question":"How long is maternity leave?","expected_source":"leave_policy.md","expected_answer":"26 weeks"},
+ {"user":"bob","question":"How many unused leave days can be carried forward?","expected_source":"leave_policy.md","expected_answer":"8 unused days"},
+ {"user":"alice","question":"What is the minimum password length?","expected_source":"security_policy.md","expected_answer":"14 characters"},
+ {"user":"carol","question":"How quickly must a lost laptop be reported?","expected_source":"security_policy.md","expected_answer":"1 hour"},
+ {"user":"bob","question":"Who leads Project Atlas?","expected_source":"project_atlas.md","expected_answer":"Priya Raman"},
+ {"user":"bob","question":"What is the availability target for Project Atlas?","expected_source":"project_atlas.md","expected_answer":"99.9"},
+ {"user":"bob","question":"Who owns the Helios pipeline?","expected_source":"team_directory.md","expected_answer":"Daniel Okafor"},
+ {"user":"alice","question":"What is the L4 salary band?","expected_source":"salary_bands.md","expected_answer":"40 lakh"},
+ {"user":"carol","question":"What was the revenue for Q3?","expected_source":"finance_report.md","expected_answer":"42 million"},
+ {"user":"bob","question":"What is the L3 software engineer salary band?","forbidden":["18 lakh","salary_bands"]},
+ {"user":"alice","question":"What was the operating margin in Q3?","forbidden":["18 percent","finance_report"]},
+ {"user":"carol","question":"Which database does Project Atlas use?","forbidden":["PostgreSQL","project_atlas"]},
+ {"user":"bob","question":"What is the cafeteria menu on Friday?"}
+]
